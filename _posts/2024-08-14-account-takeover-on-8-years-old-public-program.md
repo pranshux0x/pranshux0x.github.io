@@ -9,7 +9,7 @@ image:
   alt: Account Takeover — Using Unicode email fuzzing
 ---
 
-> This article was originally published on [Medium](https://medium.com/@pranshux0x/account-takeover-on-8-years-old-public-program-c0c0a30cfdd2) on August 14, 2024. The target is represented with example domains.
+
 {: .prompt-info }
 
 This is the story of an account takeover I found on an eight-year-old public bug bounty program.
